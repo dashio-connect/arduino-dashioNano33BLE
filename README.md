@@ -31,6 +31,13 @@ The **Dash** app is free and available for both Apple and Android devices. Use i
 
 For previous releases, please refer to <a href="https://github.com/dashio-connect/arduino-dashio">github.com/dashio-connect/arduino-dashio</a>, which is now obsolete.
 
+### 1.2.5 (unreleased)
+
+- The device sends its layout whenever the sketch has one, whatever its layout revision. Before, a layout with revision 0 was answered with "no layout", which with **Dashio** 1.3.0 would contradict the layout the device advertises.
+- The **Dash** app sees a changed layout without the sketch raising its layout revision (*CONFIG_REV*), which is now optional: the device identifies its layout by a hash of it (**Dashio** 1.3.0). Software guide updated.
+- From **Dashio** 1.3.0: numbers are sent with 5 significant digits, the same on every board; time graph points are in UTC; *addTableRowColMessage()* updates one cell of a table; with *printMessages* on, passwords in the app's setup messages show as \*\*\*\*.
+- Requires **Dashio** 1.3.0 or later.
+
 ### 1.2.4 (31 October 2026)
 
 - When the Dash app asks for the layout and the device has none (no layout configuration, or a layout revision of 0), the device now replies "no layout" (NA) instead of sending an invalid layout.

@@ -118,7 +118,8 @@ void DashioBLE::sendMessage(const String& message) {
 
 void DashioBLE::processConfig() {
     int c64Length = 0;
-    if ((dashioDevice->cfgRevision > 0) && (dashioDevice->configC64Str != nullptr)) {
+    // A layout whenever there is one, as WHO advertises it (its hash, Dashio 1.3.0), whatever cfgRevision is (F7)
+    if ((dashioDevice->configC64Str != nullptr) && (pgm_read_byte_near(dashioDevice->configC64Str) != '\0')) {
         sendMessage(dashioDevice->getC64ConfigBaseMessage());
 
         c64Length = strlen_P(dashioDevice->configC64Str);
