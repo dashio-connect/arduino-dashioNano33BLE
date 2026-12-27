@@ -22,7 +22,7 @@ You will need to install the <strong>Dash IoT</strong> app on your mobile phone 
 
 You will need to add the **DashioNano33BLE** library into your project.  It is included in the Arduino IDE Library manager. Search the library manager for the library titled "DashioNano33BLE" and install. The Arduino IDE may also ask you to install the following libraries (dependencies). Please make sure they are all installed from the Arduino IDE Library Manager.
 
-- **Dashio** (version 1.2.5 or later) is the core messaging library used to manage messages.
+- **Dashio** (1.3.0 or later) is the core messaging library used to manage messages.
 - **ArduinoBLE** is required for BLE messaging.
 
 <h3 id="toc_5">PlatformIO</h3>
@@ -31,7 +31,7 @@ Using **Dash** with the **PlatformIO** IDE is easy.
 
 1. Install the **DashioNano33BLE** library into your project. The easiest way to do this is to download the <a href="https://github.com/dashio-connect/arduino-dashioNano33BLE">**arduino-dashioNano33BLE**</a> library into the ***lib*** directory of your project.
 2. Install the **Dashio** and **ArduinoBLE** libraries listed above using the PlatformIO **Libraries** manager.
-3. Edit the ***platformio.ini*** file for you project by adding ```lib_ldf_mode = deep``` to enable all the required files to be found and also add ```monitor_speed = 115200``` to set the required serial monitor speed.
+3. Edit the ***platformio.ini*** file for your project by adding ```lib_ldf_mode = deep``` to enable all the required files to be found and also add ```monitor_speed = 115200``` to set the required serial monitor speed.
 
 Your finished ***platformio.ini*** file should look something like this:
 
